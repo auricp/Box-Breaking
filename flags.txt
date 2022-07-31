@@ -1,0 +1,15 @@
+(x)robots.txt:                               ucsec{7HeZe_4RE'N7_7EH_DR01dz_J00'Re_L00K1n9_Ph0r}
+
+(x)on notices page:                          ucsec{1T_h3LPs_T0_D1G_4R0uND}
+
+(x)admin panel comments after sql injection: ucsec{1_CaN7_83L31V3_Y0Uv3_d0N3_7h12}
+
+(x)in hidden directory inside the web pages: ucsec{1Tz_4_un1x_5Y5t3m}
+
+(x)/home/charles/flag.txt of user charles:   ucsec{Y00_W3R3'N7_5upp053D_70_ph1nD_7H1s}
+
+(x)/home/flag.txt of another test user:      ucsec{welc0ME_70_7he_d4N9Er-z0NE}
+
+(x)/opt/backups/flag.txt.bak:                ucsec{h3lL0_tH3r3!}
+
+(x)/root/flag.txt:                           ucsec{n0W_1_Am_r00t}

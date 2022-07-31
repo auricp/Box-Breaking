@@ -1,0 +1,20 @@
+version: '3'
+services:
+  app:
+    build: ./frontend
+    ports:
+      - "80:80"
+      - "22:22"
+    volumes:
+      - ./frontend/src/:/var/www/html
+  db:
+    build: ./db
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_DATABASE: 'appdb'
+      MYSQL_ROOT_PASSWORD: 'This is a good password :)'
+      MYSQL_ALLOW_EMPTY_PASSWORD : 'yes'
+    restart: always
+    volumes:
+            - "./schema.sql:/docker-entrypoint-initdb.d/1.sql"
