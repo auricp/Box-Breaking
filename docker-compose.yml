@@ -4,7 +4,7 @@ services:
     build: ./frontend
     ports:
       - "80:80"
-      - "22:22"
+      - "2222:22"
     volumes:
       - ./frontend/src/:/var/www/html
   db:
