@@ -5,4 +5,4 @@ CREATE TABLE users (
 );
 
 INSERT INTO users (username, password)
-VALUES ('admin', 'This is a good password :)');
+VALUES ('admin', 'starwars');
