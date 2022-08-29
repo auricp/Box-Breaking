@@ -33,6 +33,7 @@ RUN chmod 644 /home/charles/.ssh/id_rsa.pub
 RUN chown charles:charles /home/charles/.ssh/authorized_keys
 RUN chown charles:charles /home/charles/.ssh/id_rsa
 RUN chown charles:charles /home/charles/.ssh/id_rsa.pub
+RUN chown -R charles:charles /var/www/html/
 
 RUN mkdir /opt/backups
 RUN echo "charles:Applesauce1" > /opt/backups/pw.txt.bak
