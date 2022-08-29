@@ -1,0 +1,19 @@
+version: "3"
+services:
+    web:
+        build:
+            context: ./website
+            dockerfile: Dockerfile
+        ports:
+            - "8080:80"
+    db:
+        ports:
+            - "3307:3306"
+        image: mysql
+        command: --default-authentication-plugin=mysql_native_password
+        restart: always
+        environment:
+            MYSQL_ROOT_PASSWORD: example
+            MYSQL_DATABASE: phplogin
+        volumes:
+            - ./website/populate.sql:/docker-entrypoint-initdb.d/dump.sql
